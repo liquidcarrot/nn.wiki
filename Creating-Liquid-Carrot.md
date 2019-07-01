@@ -42,3 +42,13 @@
 
 **Tools**
 - https://www.npmjs.com/package/worker-farm
+
+### Streaming (Node)
+
+**Tools**
+- https://github.com/caolan/highland
+
+### Streaming (Browser)
+
+**Tools**
+- https://github.com/caolan/highland
