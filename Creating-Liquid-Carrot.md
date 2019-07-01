@@ -5,6 +5,8 @@
 **Articles**
 
 - [Writing JavaScript Modules for Both Browser and Node.js](https://www.matteoagosti.com/blog/2013/02/24/writing-javascript-modules-for-both-browser-and-node/)
+- [Publishing packages that can be used in browsers and Node](https://zellwk.com/blog/publishing-npm-packages-that-can-be-used-in-browsers-and-node/)
+- [JavaScript module to run both in a browser and in Node.js](https://code-maven.com/javascript-module-to-run-in-browser-and-in-node)
 
 **Tools**
 
