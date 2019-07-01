@@ -24,6 +24,10 @@
 - [Publishing packages that can be used in browsers and Node](https://zellwk.com/blog/publishing-npm-packages-that-can-be-used-in-browsers-and-node/)
 - [JavaScript module to run both in a browser and in Node.js](https://code-maven.com/javascript-module-to-run-in-browser-and-in-node)
 
+**Examples**
+
+- [Highland.js - Streaming in Node.js & The Browser](https://github.com/caolan/highland/blob/master/lib/global.js)
+
 **Tools**
 
 - [Browserify](http://browserify.org/)
