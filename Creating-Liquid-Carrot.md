@@ -46,6 +46,11 @@
 **Tools**
 - https://www.npmjs.com/package/worker-farm
 
+### Threading (Browser)
+
+**Articles**
+- [MDN `Worker` Documentation](https://developer.mozilla.org/en-US/docs/Web/API/Worker)
+
 ### Streaming (Node)
 
 **Tools**
