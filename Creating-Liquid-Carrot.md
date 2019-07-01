@@ -29,6 +29,9 @@
 
 **Articles**
 - [Node.js multithreading: What are Worker Threads and why do they matter?](https://blog.logrocket.com/node-js-multithreading-what-are-worker-threads-and-why-do-they-matter-48ab102f8b10/)
+- [Multi threading and multiple process in Node.js](https://itnext.io/multi-threading-and-multi-process-in-node-js-ffa5bb5cde98)
+- [Is it possible to achieve multithreading in nodejs?](https://stackoverflow.com/questions/40028377/is-it-possible-to-achieve-multithreading-in-nodejs)
+- [What are the drawbacks of making a multi-threaded JavaScript runtime implementation?](https://softwareengineering.stackexchange.com/questions/315454/what-are-the-drawbacks-of-making-a-multi-threaded-javascript-runtime-implementat)
 
 **Tools**
 - https://www.npmjs.com/package/worker-farm
