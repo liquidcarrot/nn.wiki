@@ -2,6 +2,14 @@
 
 ### Supporting Browser & Node.js
 
+**Articles**
+
+- [Writing JavaScript Modules for Both Browser and Node.js](https://www.matteoagosti.com/blog/2013/02/24/writing-javascript-modules-for-both-browser-and-node/)
+
+**Tools**
+
+- [Browserify](http://browserify.org/)
+
 ### Threading (Node)
 
 **Articles**
