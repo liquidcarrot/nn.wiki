@@ -7,10 +7,12 @@
 - [Writing JavaScript Modules for Both Browser and Node.js](https://www.matteoagosti.com/blog/2013/02/24/writing-javascript-modules-for-both-browser-and-node/)
 - [Publishing packages that can be used in browsers and Node](https://zellwk.com/blog/publishing-npm-packages-that-can-be-used-in-browsers-and-node/)
 - [JavaScript module to run both in a browser and in Node.js](https://code-maven.com/javascript-module-to-run-in-browser-and-in-node)
+- [Exports & Dynamic Dependencies for Node and the Browser](https://medium.com/@RICEaaron/exports-dynamic-dependencies-for-node-and-the-browser-19b0da328acb)
 
 **Examples**
 
-- [Highland.js - Streaming in Node.js & The Browser](https://github.com/caolan/highland/blob/master/lib/global.js)
+- [Grunt, Browserify, Jasmine, Node Example - Dynamically Importing Modules](https://github.com/amitayd/grunt-browserify-jasmine-node-example/blob/master/src/common/PersistentReaderWriter.js)
+- [Highland.js - Streaming in Node.js & The Browser - Dynamically Exporting Modules](https://github.com/caolan/highland/blob/master/lib/global.js)
 
 **Tools**
 
