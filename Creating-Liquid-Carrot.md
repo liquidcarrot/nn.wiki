@@ -6,6 +6,7 @@
 **Articles**
 
 - [UI Testing with Puppeteer and Mocha — Part 1 (Getting Started)](https://medium.com/@ankit_m/ui-testing-with-puppeteer-and-mocha-part-1-getting-started-b141b2f9e21)
+- [Running Mocha Tests as Native ES6 Modules in a Browser](https://medium.com/dailyjs/running-mocha-tests-as-native-es6-modules-in-a-browser-882373f2ecb0)
 - [Using Mocha with Puppeteer](https://checklyhq.com/docs/browser-checks/using-mocha/)
 - [Inject jQuery into Puppeteer Page](https://stackoverflow.com/questions/46987516/inject-jquery-into-puppeteer-page)
 
