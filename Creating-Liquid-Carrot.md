@@ -1,5 +1,18 @@
 # Part 1: Technology
 
+### Testing Infrastructure
+>TDD is best when implemented early - it saves lives, keeps users happy and secure, cures early-onset balding, reduces team-wide WTF's/minute, and makes your project look cool (i.e. `build | passing` tags).
+
+**Articles**
+
+- [UI Testing with Puppeteer and Mocha — Part 1 (Getting Started)](https://medium.com/@ankit_m/ui-testing-with-puppeteer-and-mocha-part-1-getting-started-b141b2f9e21)
+
+**Tools**
+
+- https://www.npmjs.com/package/mocha
+- https://www.npmjs.com/package/chai
+- https://www.npmjs.com/package/puppeteer
+
 ### Supporting Browser & Node.js
 
 **Articles**
