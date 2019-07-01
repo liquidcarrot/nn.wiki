@@ -1,6 +1,6 @@
 # Part 1: Technology
 
-### Testing Infrastructure
+### Testing Browser & Node.js
 >TDD is best when implemented early - it saves lives, keeps users happy and secure, cures early-onset balding, reduces team-wide WTF's/minute, and makes your project look cool (i.e. `build | passing` tags).
 
 **Articles**
