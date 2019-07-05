@@ -42,6 +42,7 @@
 - [Multi threading and multiple process in Node.js](https://itnext.io/multi-threading-and-multi-process-in-node-js-ffa5bb5cde98)
 - [Is it possible to achieve multithreading in nodejs?](https://stackoverflow.com/questions/40028377/is-it-possible-to-achieve-multithreading-in-nodejs)
 - [What are the drawbacks of making a multi-threaded JavaScript runtime implementation?](https://softwareengineering.stackexchange.com/questions/315454/what-are-the-drawbacks-of-making-a-multi-threaded-javascript-runtime-implementat)
+- [Optimising* Node.js for Speed: Part 3](https://medium.com/@psiphi75/optimising-node-js-for-speed-part-3-aebd1c37fe6c)
 
 **Tools**
 - https://www.npmjs.com/package/worker-farm
