@@ -49,7 +49,18 @@
 ### Threading (Browser)
 
 **Articles**
+- [Run web worker with a function, rather than external file](http://jsbin.com/xaduhutofe/edit?js,console)
 - [MDN `Worker` Documentation](https://developer.mozilla.org/en-US/docs/Web/API/Worker)
+- [MDN `navigator.hardwareConcurrency` Documentation](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorConcurrentHardware/hardwareConcurrency)
+- [Get number of CPU cores in JavaScript?](https://stackoverflow.com/questions/3289465/get-number-of-cpu-cores-in-javascript)
+- [The Basics of Web Workers](https://www.html5rocks.com/en/tutorials/workers/basics/)
+
+**Examples**
+- http://jsfiddle.net/unKCK/
+- [JavaScript Web Workers in w/ One File](https://stackoverflow.com/questions/5408406/web-workers-without-a-separate-javascript-file#answer-6454685)
+
+**Tools**
+- https://www.npmjs.com/package/multithread.js
 
 ### Streaming (Node)
 
