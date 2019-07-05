@@ -55,6 +55,7 @@
 - [MDN `navigator.hardwareConcurrency` Documentation](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorConcurrentHardware/hardwareConcurrency)
 - [Get number of CPU cores in JavaScript?](https://stackoverflow.com/questions/3289465/get-number-of-cpu-cores-in-javascript)
 - [The Basics of Web Workers](https://www.html5rocks.com/en/tutorials/workers/basics/)
+- [Naming a Web Worker for Future Reference](https://stackoverflow.com/questions/44885803/can-you-assign-a-name-to-a-web-worker)
 
 **Examples**
 - http://jsfiddle.net/unKCK/
