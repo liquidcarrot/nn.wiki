@@ -26,6 +26,7 @@
 - [Running Mocha Tests as Native ES6 Modules in a Browser](https://medium.com/dailyjs/running-mocha-tests-as-native-es6-modules-in-a-browser-882373f2ecb0)
 - [Using Mocha with Puppeteer](https://checklyhq.com/docs/browser-checks/using-mocha/)
 - [Inject jQuery into Puppeteer Page](https://stackoverflow.com/questions/46987516/inject-jquery-into-puppeteer-page)
+- [How to separate mocha tests in multiple files](https://www.alxolr.com/articles/how-to-separate-mocha-tests-in-multiple-files)
 
 **Tools**
 - https://www.npmjs.com/package/mocha
