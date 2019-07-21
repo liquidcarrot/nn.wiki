@@ -1,5 +1,21 @@
 # Neuron Propagation
 
+## Architecture
+
+**Neuron**
+
+| Property | Type | Default |
+| --- | --- | --- |
+| **`weights`** | `Map` |  |
+| **`outgoing`** | `Map` |  |
+| **`incoming`** | `Map` |  |
+
+| Functions | Description |
+| --- | --- |
+| **`update(target_id)`** | Update weight of incoming `neuron` |
+| **`learn([target])`** | Learns from feedback or critiques from outgoing `neurons` |
+| **`activate([input])`** | Fires a signal from `input` stimulus or incoming `neurons` |
+
 ## Lifecycle
 
 The following is a proposal for a backpropagation architecture (i.e. execution order and state life-cycle throughout propagation).
