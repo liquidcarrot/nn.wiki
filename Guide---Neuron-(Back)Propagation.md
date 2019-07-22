@@ -1,6 +1,29 @@
-# Backpropagation Step-by-Step Example
+# Backpropagation
+>_"the sum of parts is greater than the whole"_
 
 ## Concept
+
+**Summary**
+
+Neural networks help computers "think" like people; backpropagation helps these "neural networks" achieve this feat. 
+
+Back-propagation is an algorithm that helps many small parts (neurons) learn to work together to perform tasks more complicated than they could otherwise achieve individually (i.e. brains) through "supervised learning". 
+
+Though backpropagation tries to mimic the way that our brain networks information to learn from teachers, parents, and books (i.e. "supervised learning"), it can be applied to non-neural networks - _i.e. try to see where you can implement this in your day-to-day life_.
+
+**Introduction**
+
+Conceptually, backpropagation is a rather simple algorithm which takes previous information and experience to teach someone - or something 😜 - how to perform a task.
+
+Using some "broad strokes" here, it looks something like this:
+
+1) Given a situation, do something.
+2) Given the action taken, a "supervisor" will mention what should have been done.
+3) Given the "right answer", figure out what could have been interpreted - or done - differently to achieve something closer to the "right answer" given the same situation again.
+
+Though it's not the best algorithm, it's a pretty good start - it was one of the first algorithms that allowed us to train computer to do things with data, instead of code - _i.e. I need you to [INSERT SUPER BORING, MONOTONOUS, &  TIME-CONSUMING  JOB HERE] before this Friday's meeting, everything you need to know is in that 34 story building of back-to-back file cabinets; figure it out_.
+
+The beauty of backpropagation was that it a) could be run on a computer, which is a ~1000x faster than people, b) it could - in theory - perform better than any person (not just faster), and c) you can now free up a person's time - in theory - to focus on harder or newer problems.
 
 ## Architecture
 
