@@ -23,7 +23,17 @@ Using some "broad strokes" here, it looks something like this:
 
 Though it's not the best algorithm, it's a pretty good start - it was one of the first algorithms that allowed us to train computer to do things with data, instead of code - _i.e. I need you to [INSERT SUPER BORING, MONOTONOUS, &  TIME-CONSUMING  JOB HERE] before this Friday's meeting, everything you need to know is in that 34 story building of back-to-back file cabinets; figure it out_.
 
-The beauty of backpropagation was that it a) could be run on a computer, which is a ~1000x faster than people, b) it could - in theory - perform better than any person (not just faster), and c) you can now free up a person's time - in theory - to focus on harder or newer problems.
+The beauty of backpropagation is it:
+
+a) could be run on a computer, which is a ~1000x faster than people
+b) it could - in theory - perform better than any person (not just faster)
+c) you can now free up a person's time - in theory - to focus on harder or newer problems
+
+However, today many drawbacks have come to the surface.
+
+**Drawbacks**
+
+1. 
 
 ## Architecture
 
