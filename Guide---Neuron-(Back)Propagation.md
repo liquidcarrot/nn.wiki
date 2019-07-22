@@ -1,4 +1,6 @@
-# Neuron Propagation
+# Backpropagation Step-by-Step Example
+
+## Concept
 
 ## Architecture
 
