@@ -4,11 +4,14 @@
 
 **Neuron**
 
-| Property | Type | Default |
-| --- | --- | --- |
-| **`weights`** | `Map` |  |
-| **`outgoing`** | `Map` |  |
-| **`incoming`** | `Map` |  |
+| Property | Type | Default | Description |
+| --- | --- | --- | --- |
+| **`bias`** | `number` | `Math.random() * 2 - 1` |  |
+| **`output`** | `number` |  | Last output from `neuron.activate()` |
+| **`derivative`** | `number` |  |  Derivative of `output` |
+| **`weights`** | `Map` | `Math.random() * 2 - 1` | A list of connection weights to/from `incoming` | 
+| **`outgoing`** | `Map` | `Map {}` | List of all target neurons (i.e. outgoing connections) - _Map Search is `O(1)` vs Array Search which is `O(n)`_ |
+| **`incoming`** | `Map` | `Map {}` | List of all targeting neurons (i.e. incoming connections) - _Map Search is `O(1)` vs Array Search which is `O(n)`_ |
 
 | Functions | Description |
 | --- | --- |
