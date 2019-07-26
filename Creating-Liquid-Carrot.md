@@ -8,6 +8,8 @@
 * [Threading (Browser)]()
 * [Streaming (Node)]()
 * [Streaming (Browser)]()
+* [Documentation (Markdown)]()
+* [Documentation (HTML)]()
 
 
 ### Supporting Browser & Node.js - _[Back to Top](#table-of-contents)_
