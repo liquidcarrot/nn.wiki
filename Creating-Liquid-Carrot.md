@@ -99,6 +99,7 @@
 **Articles**
 
 - [How to JSDoc](https://www.akshatsharma.com/posts/how%20to%20jsdoc/index.html)
+- [Auto-Generated Documentation Tools for JavaScript](https://dev.to/joelnet/lets-talk-about-auto-generated-documentation-tools-for-javascript-49ol)
 
 **Tools**
 
