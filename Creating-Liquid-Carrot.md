@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-* [Supporting Browser & Node.js](user-content-supporting-browser--nodejs)
+* [Supporting Browser & Node.js](#supporting-browser--nodejs---back-to-top)
 * [Testing Browser & Node.js](user-content-testing-browser--nodejs)
 * [Threading (Node)]()
 * [Threading (Browser)]()
