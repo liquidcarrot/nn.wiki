@@ -90,15 +90,15 @@
 
 ### Documentation (Markdown) - _[Back to Top](#table-of-contents)_
 
-**Articles**
-
-- [How to JSDoc](https://www.akshatsharma.com/posts/how%20to%20jsdoc/index.html)
-
 **Tools**
 
 - https://www.npmjs.com/package/jsdoc-to-markdown
 
 ### Documentation (HTML) - _[Back to Top](#table-of-contents)_
+
+**Articles**
+
+- [How to JSDoc](https://www.akshatsharma.com/posts/how%20to%20jsdoc/index.html)
 
 **Tools**
 
