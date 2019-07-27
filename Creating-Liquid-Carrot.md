@@ -12,7 +12,7 @@
 * [Part 2: Architecture](#part-2-architecture---back-to-top)
     * [Connection](#connections---back-to-top)
     * [Neuron](#neurons---back-to-top)
-    * [Group](#groups---back-to-top)
+    * [Group](#group---back-to-top)
     * [Network](#networks---back-to-top)
     * [Team](#teams---back-to-top)
     * [Population](#populations---back-to-top)
