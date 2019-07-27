@@ -14,9 +14,9 @@
     * [Neuron](#neurons---back-to-top)
     * [Group](#group---back-to-top)
     * [Network](#network---back-to-top)
-    * [Team](#teams---back-to-top)
-    * [Population](#populations---back-to-top)
-    * [Environment](#environments---back-to-top)
+    * [Team](#team---back-to-top)
+    * [Population](#population---back-to-top)
+    * [Environment](#environment---back-to-top)
     * [Data](#data---back-to-top)
     * [Bot](#bot---back-to-top)
 
