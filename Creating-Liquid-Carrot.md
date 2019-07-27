@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [Part 1: Technology]()
+* [Part 1: Technology](#part-1-technology---back-to-top)
     * [Supporting Browser & Node.js](#supporting-browser--nodejs---back-to-top)
     * [Testing Browser & Node.js](#testing-browser--nodejs---back-to-top)
     * [Threading (Node)](#threading-node---back-to-top)
@@ -9,16 +9,16 @@
     * [Streaming (Browser)](#streaming-browser---back-to-top)
     * [Documentation (Markdown)](#documentation-markdown---back-to-top)
     * [Documentation (HTML)](#documentation-html---back-to-top)
-* [Part 2: Architecture]()
-    * [Connection]()
-    * [Neuron]()
-    * [Group]()
-    * [Network]()
-    * [Team]()
-    * [Population]()
-    * [Environment]()
-    * [Data]()
-    * [Bot]()
+* [Part 2: Architecture](#part-2-architecture---back-to-top)
+    * [Connection](#connection---back-to-top)
+    * [Neuron](#neuron---back-to-top)
+    * [Group](#group---back-to-top)
+    * [Network](#network---back-to-top)
+    * [Team](#team---back-to-top)
+    * [Population](#population---back-to-top)
+    * [Environment](#environment---back-to-top)
+    * [Data](#data---back-to-top)
+    * [Bot](#bot---back-to-top)
 
 # Part 1: Technology - _[Back to Top](#table-of-contents)_
 
