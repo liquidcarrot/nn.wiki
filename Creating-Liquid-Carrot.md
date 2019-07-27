@@ -13,7 +13,7 @@
     * [Connection](#connections---back-to-top)
     * [Neuron](#neurons---back-to-top)
     * [Group](#group---back-to-top)
-    * [Network](#networks---back-to-top)
+    * [Network](#network---back-to-top)
     * [Team](#teams---back-to-top)
     * [Population](#populations---back-to-top)
     * [Environment](#environments---back-to-top)
