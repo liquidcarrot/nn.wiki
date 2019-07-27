@@ -20,7 +20,7 @@
     * [Data]()
     * [Bot]()
 
-# Part 1: Technology
+# Part 1: Technology - _[Back to Top](#table-of-contents)_
 
 ### Supporting Browser & Node.js - _[Back to Top](#table-of-contents)_
 
@@ -115,31 +115,31 @@
 
 - https://www.npmjs.com/package/toast-jsdoc
 
-# Part 2: Architecture 
+# Part 2: Architecture - _[Back to Top](#table-of-contents)_
 
-### Connections
+### Connections - _[Back to Top](#table-of-contents)_
 >Connections help track relationships between _Neurons_ or _Groups_ and move information among them.
 
-### Neurons
+### Neurons - _[Back to Top](#table-of-contents)_
 >Neurons are the basic building block of neural networks - and cognition, in general.
 
-### Group
+### Group - _[Back to Top](#table-of-contents)_
 >Groups are an abstraction to handle a collection of _Neurons_ or other_Group_.
 
-### Network
+### Network - _[Back to Top](#table-of-contents)_
 >Networks serve as the first unit of cognition and a collection of _neurons_ and _groups_ tied together.
 
-### Team
+### Team - _[Back to Top](#table-of-contents)_
 >Teams serve as a collection of _networks_ working together to solve a group of problems.
 
-### Population
+### Population - _[Back to Top](#table-of-contents)_
 >Population is an abstraction to handle a collection of _Networks_ or _Teams_.
 
-### Environment
+### Environment - _[Back to Top](#table-of-contents)_
 >Environment is standardized API that _Populations_, _Teams_, and _Networks_ can consume to train or learn.
 
-### Data
+### Data - _[Back to Top](#table-of-contents)_
 >Data is a utility API for _Environments_, _Populations_, _Teams_, and _Networks_ to train or learn from data.
 
-### Bot
+### Bot - _[Back to Top](#table-of-contents)_
 >Bot is an abstraction of _Data_, _Environment_, _Population_, _Teams_, and _Networks_ that focuses on non-technical ease-of-use.
