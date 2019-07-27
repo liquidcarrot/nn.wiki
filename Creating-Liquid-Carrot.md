@@ -1,16 +1,26 @@
-# Part 1: Technology
-
 ## Table of Contents
 
-* [Supporting Browser & Node.js](#supporting-browser--nodejs---back-to-top)
-* [Testing Browser & Node.js](#testing-browser--nodejs---back-to-top)
-* [Threading (Node)](#threading-node---back-to-top)
-* [Threading (Browser)](#threading-browser---back-to-top)
-* [Streaming (Node)](#streaming-node---back-to-top)
-* [Streaming (Browser)](#streaming-browser---back-to-top)
-* [Documentation (Markdown)](#documentation-markdown---back-to-top)
-* [Documentation (HTML)](#documentation-html---back-to-top)
+* [Part 1: Technology]()
+    * [Supporting Browser & Node.js](#supporting-browser--nodejs---back-to-top)
+    * [Testing Browser & Node.js](#testing-browser--nodejs---back-to-top)
+    * [Threading (Node)](#threading-node---back-to-top)
+    * [Threading (Browser)](#threading-browser---back-to-top)
+    * [Streaming (Node)](#streaming-node---back-to-top)
+    * [Streaming (Browser)](#streaming-browser---back-to-top)
+    * [Documentation (Markdown)](#documentation-markdown---back-to-top)
+    * [Documentation (HTML)](#documentation-html---back-to-top)
+* [Part 2: Architecture]()
+    * [Connection]()
+    * [Neuron]()
+    * [Group]()
+    * [Network]()
+    * [Team]()
+    * [Population]()
+    * [Environment]()
+    * [Data]()
+    * [Bot]()
 
+# Part 1: Technology
 
 ### Supporting Browser & Node.js - _[Back to Top](#table-of-contents)_
 
@@ -104,3 +114,32 @@
 **Tools**
 
 - https://www.npmjs.com/package/toast-jsdoc
+
+# Part 2: Architecture 
+
+### Connections
+>Connections help track relationships between _Neurons_ or _Groups_ and move information among them.
+
+### Neurons
+>Neurons are the basic building block of neural networks - and cognition, in general.
+
+### Group
+>Groups are an abstraction to handle a collection of _Neurons_ or other_Group_.
+
+### Network
+>Networks serve as the first unit of cognition and a collection of _neurons_ and _groups_ tied together.
+
+### Team
+>Teams serve as a collection of _networks_ working together to solve a group of problems.
+
+### Population
+>Population is an abstraction to handle a collection of _Networks_ or _Teams_.
+
+### Environment
+>Environment is standardized API that _Populations_, _Teams_, and _Networks_ can consume to train or learn.
+
+### Data
+>Data is a utility API for _Environments_, _Populations_, _Teams_, and _Networks_ to train or learn from data.
+
+### Bot
+>Bot is an abstraction of _Data_, _Environment_, _Population_, _Teams_, and _Networks_ that focuses on non-technical ease-of-use.
