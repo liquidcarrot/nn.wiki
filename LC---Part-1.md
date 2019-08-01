@@ -126,3 +126,37 @@ function Neuron() {
 ...
 ```
 
+**Step 6 - Teaching a neuron**
+
+
+```javascript
+...
+
+function Neuron() {
+  ...
+
+  this.propagate = function(target, rate=0.3) {
+    const self = this;
+    
+    //𝛿E /𝛿squash
+    const sum = target == undefined ? Object.keys(this.outgoing.targets).reduce(function(total, target, index) {
+        // Δweight
+        self.outgoing.targets[target].incoming.weights[self.id] = self.outgoing.weights[target] -= rate * self.outgoing.targets[target].error * self.output;
+        
+        return total += self.outgoing.targets[target].error * self.outgoing.weights[target];
+      }, 0) : this.output - target;
+    
+    // 𝛿squash/𝛿sum
+    this.error = sum * this._output
+    
+    // Δbias
+    this.bias -= rate * this.error;
+    
+    return this.error;
+  }
+
+  // Code here...
+}
+
+...
+```
