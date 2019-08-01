@@ -87,3 +87,42 @@ function Neuron() {
 
 ...
 ```
+
+Alone neurons are much weaker than they are together, with `neuron.connect()` we can begin to build small networks of neurons and enable the creation of larger networks as well. `neuron.connect()` allows us to track the activity of neighboring neurons and pass information to/from them.
+
+**Step 5 - Using a neuron**
+
+```javascript
+...
+
+function Neuron() {
+  ...
+
+  this.activate = function(input) {
+    const self = this;
+    
+    function sigmoid(x) { return 1 / (1 + Math.exp(-x)) } // f(x)
+    function _sigmoid(x) { return sigmoid(x) * (1 - sigmoid(x)) } f'(x)
+    
+    if(input) {
+      this._output = 1; // f'(x)
+      this.output = input; // f(x)
+    } else {
+      // Σ (x • w)
+      const sum = Object.keys(this.incoming.targets).reduce(function(total, target, index) {
+        return total += self.incoming.targets[target].output * self.incoming.weights[target];
+      }, this.bias);
+      
+      this._output = _sigmoid(sum); // f'(x)
+      this.output = sigmoid(sum); // f(x)
+    }
+    
+    return this.output;
+  }
+
+  // Code here...
+}
+
+...
+```
+
