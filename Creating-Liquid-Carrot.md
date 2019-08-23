@@ -117,18 +117,28 @@
 
 # Part 2: Architecture - _[Back to Top](#table-of-contents)_
 
-**Serialization vs Parallelization Table**
+**Serialization vs Parallelization vs Streaming vs Threading Table**
 
 Neural networks consist, primarily, of A LOT of neurons running _dot product_ operations on data or results of "previous" neurons in the network and the _squashing_ said _dot product_ somehow - e.g. sigmoid function, ReLU function, etc. To run neural networks efficiently, we developers try to run operations in parallel using GPUs whenever possible. Here's a table outlining when the different `dot` and `squash` operations can be run in parallel (w/ GPUs).
 
 | Abstraction | Function | Serial | Parallel |
 | --- | --- | --- | --- |
 | Neuron | `dot` | `true` | `true` |
-| Neuron | `squash` | `true` | `false` |
+| Neuron | `squash` | `true` | `false` | 
 | Group | `dot` | `true` | `true` |
 | Group | `squash` | `true` | `true` |
 | Network | `dot` | `true` | `true` |
 | Network | `squash` | `true` | `true` |
+
+**Streaming vs ELT**
+
+Much like CPU vs GPU computing streaming and threading are complementary techniques that can further accelerate the speed at which a tool "runs". When using neural networks it's important that we squeeze out every computational resource that we can. Streaming allows us to consume less data and limit the amount of data that we consume per unit of time; threading allows us to process the data faster. Below we have a list of when we can use each technique.
+
+| Abstraction | Streaming | Threading |
+| --- | --- | --- |
+| Neuron | `false` | `false` |
+| Group | `false` | `true` |
+| Network | `true` | `true` |
 
 ### Connections - _[Back to Top](#table-of-contents)_
 >Connections help track relationships between _Neurons_ or _Groups_ and move information among them.
